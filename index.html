@@ -56,8 +56,8 @@
         <p id="message" role="alert" hidden></p>
       </form>
       <div class="get">
-        <a class="b" href="download/Keepreel-1.0.0.apk" download><svg aria-hidden="true"><use href="#android"/></svg><span>Android app<small>Android 10 or newer, 21 MB</small></span></a>
-        <a class="b" href="download/Keepreel-1.0.0.exe" download><svg aria-hidden="true"><use href="#windows"/></svg><span>Windows app<small>Windows 10 or 11, 34 MB</small></span></a>
+        <a class="b" href="download/Keepreel-1.1.0.apk" download><svg aria-hidden="true"><use href="#android"/></svg><span>Android app<small>Android 10 or newer, 21 MB</small></span></a>
+        <a class="b" href="download/Keepreel-1.1.0.exe" download><svg aria-hidden="true"><use href="#windows"/></svg><span>Windows app<small>Windows 10 or 11, 34 MB</small></span></a>
       </div>
       <p class="free">Free. No account needed.</p>
     </div>
@@ -97,6 +97,21 @@
   </div>
 </section>
 
+<section class="whole" id="accounts">
+  <div class="w">
+    <div>
+      <h2>Take the whole account</h2>
+      <p>Paste the link of a YouTube or TikTok page, or of a playlist. Keepreel lists the newest 200 videos and downloads as many as you say, in the quality you want.</p>
+      <p>YouTube Shorts too. Instagram, Facebook and X show these lists only after login, so there you paste several video links together.</p>
+    </div>
+    <div class="acc" aria-hidden="true">
+      <div class="grid"><img src="images/dance.svg" alt="" loading="lazy"><img src="images/city.svg" alt="" loading="lazy"><img src="images/surf.svg" alt="" loading="lazy"><img src="images/cat.svg" alt="" loading="lazy"><img src="images/goal.svg" alt="" loading="lazy"><img src="images/ramen.svg" alt="" loading="lazy"></div>
+      <div class="nums"><b>10</b><b>50</b><b class="on">100</b><b>200</b></div>
+      <span class="go"><svg><use href="#down"/></svg>Download 100 videos</span>
+    </div>
+  </div>
+</section>
+
 <section class="sites" id="sites">
   <div class="w"><h2>The places you already watch</h2><p>Public videos from these sites, and from many more that the apps know.</p></div>
   <ul class="wall">
@@ -119,15 +134,15 @@
         <svg aria-hidden="true"><use href="#android"/></svg>
         <h3>For Android</h3>
         <ol><li>Tap the button and open the file when it has arrived.</li><li>If your phone asks, allow your browser to install apps.</li><li>Tap Install, then open Keepreel.</li></ol>
-        <a class="big" href="download/Keepreel-1.0.0.apk" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Android</a>
-        <p>Version 1.0.0. The phone says "not found" or "not compatible"? Take the <a href="download/Keepreel-1.0.0-32bit.apk" download>version for older phones</a>.</p>
+        <a class="big" href="download/Keepreel-1.1.0.apk" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Android</a>
+        <p>Version 1.1.0. The phone says "not found" or "not compatible"? Take the <a href="download/Keepreel-1.1.0-32bit.apk" download>version for older phones</a>.</p>
       </article>
       <article id="for-windows">
         <svg aria-hidden="true"><use href="#windows"/></svg>
         <h3>For Windows</h3>
         <ol><li>Click the button and open the file.</li><li>If Windows shows a blue box, click More info, then Run anyway. It appears because the app is new and not signed.</li><li>Keepreel opens and puts an icon on your desktop.</li></ol>
-        <a class="big" href="download/Keepreel-1.0.0.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
-        <p>Version 1.0.0. No administrator password needed.</p>
+        <a class="big" href="download/Keepreel-1.1.0.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+        <p>Version 1.1.0. No administrator password needed.</p>
       </article>
     </div>
   </div>
@@ -138,11 +153,11 @@
     <h2>Questions</h2>
     <div>
       <details open><summary>Does pasting a link here download the video?</summary><p>Your link opens in the Keepreel app, and the app downloads the video straight from the site to your device. That is why you install it once. Nothing passes through a server of ours.</p></details>
-      <details><summary>Is it really free?</summary><p>Yes. Downloading is free, without an account.</p></details>
+      <details><summary>Is it really free?</summary><p>Yes. Downloading is free, without an account. Whole accounts are free for now too; later, lists of more than 10 videos at once will need Pro.</p></details>
       <details><summary>Can it download private videos?</summary><p>No. Only public videos that open without signing in.</p></details>
       <details><summary>Where are my videos?</summary><p>In the Downloads folder of your phone or PC, inside a folder named Keepreel. The app also lists them.</p></details>
       <details><summary>Is there an iPhone or Mac version?</summary><p>Not yet. Keepreel is for Android and Windows.</p></details>
-      <details><summary>What does Keepreel know about me?</summary><p>The apps send us nothing. They talk to the site that hosts your video, and to GitHub for updates of the downloading tool.</p></details>
+      <details><summary>What does Keepreel know about me?</summary><p>The apps send us nothing. They talk to the site that hosts your video, and to GitHub for updates of the downloading tool and the address of our server.</p></details>
     </div>
   </div>
 </section>
@@ -154,9 +169,10 @@
     <div class="cols">
       <div class="about"><a class="logo" href="#top"><img src="images/icon.svg" alt="" width="42" height="42"><span>Keep<b>reel</b></span></a><p>A fast video downloader for Android and Windows.</p></div>
       <nav aria-label="Download"><h3>Download</h3><a href="#for-android">Android</a><a href="#for-windows">Windows</a><a href="https://github.com/MrAdnanAkbar/keepreel">GitHub</a></nav>
-      <nav aria-label="Keepreel"><h3>Keepreel</h3><a href="#speed">Speed</a><a href="#how">How it works</a><a href="#sites">Sites</a></nav>
+      <nav aria-label="Keepreel"><h3>Keepreel</h3><a href="#speed">Speed</a><a href="#how">How it works</a><a href="#accounts">Whole accounts</a><a href="#sites">Sites</a></nav>
       <nav aria-label="Help"><h3>Help</h3><a href="#questions">Questions</a><a href="https://github.com/MrAdnanAkbar/keepreel/issues">Report a problem</a><a href="https://mradnanakbar.github.io/local-transfer/">Local Transfer</a></nav>
     </div>
+    <div class="by"><img src="images/icon.svg" alt="" width="54" height="54"><p>Developed by<strong>Mahar Adnan Akbar</strong></p><span>Version 1.1.0</span></div>
     <p class="fine">Only download videos that are yours or that you have permission to save. Not affiliated with any of the sites named here.</p>
   </div>
   <div class="word" aria-hidden="true">Keepreel</div>

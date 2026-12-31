@@ -11,3 +11,5 @@ This repository holds the page and the finished apps.
 
 When a Keepreel server is online, put its address in `SERVER` at the top of
 `page.js`. Links are then downloaded right on the page, without the app.
+
+Developed by **Mahar Adnan Akbar**.

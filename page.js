@@ -4,8 +4,8 @@
 const SERVER = '';
 
 const APPS = {
-  android: { name: 'Android', file: 'download/Keepreel-1.0.0.apk' },
-  windows: { name: 'Windows', file: 'download/Keepreel-1.0.0.exe' },
+  android: { name: 'Android', file: 'download/Keepreel-1.1.0.apk' },
+  windows: { name: 'Windows', file: 'download/Keepreel-1.1.0.exe' },
 };
 const $ = (id) => document.getElementById(id);
 const agent = navigator.userAgent;
