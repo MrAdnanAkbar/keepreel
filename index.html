@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Keepreel: video downloader for Android and Windows</title>
+<meta name="description" content="Paste a link from TikTok, YouTube, Instagram, Facebook, X and more, and keep the video as MP4 or MP3. Free app for Android and Windows.">
+<meta name="theme-color" content="#06201c">
+<link rel="canonical" href="https://mradnanakbar.github.io/keepreel/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keepreel: copy a link, keep the video">
+<meta property="og:description" content="Fast video downloader for Android and Windows. MP4 up to 1080p, or MP3. Free.">
+<meta property="og:url" content="https://mradnanakbar.github.io/keepreel/">
+<meta property="og:image" content="https://mradnanakbar.github.io/keepreel/images/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="images/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="android" viewBox="0 0 24 24"><path fill="currentColor" d="M7.4 9.2 5.7 6.300a.7.7 0 0 1 1.2-.7l1.7 3a9.2 9.2 0 0 1 6.8 0l1.7-3a.7.7 0 1 1 1.2.7l-1.7 2.900A8.6 8.6 0 0 1 21 16.500H3a8.6 8.6 0 0 1 4.4-7.300zM8 13.600a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></symbol>
+  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5 10.5 4.400v7.100H3zM11.5 4.3 21 3v8.500h-9.500zM3 12.500h7.500v7.100L3 18.500zM11.5 12.500H21V21l-9.5-1.300z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.500v13a1 1 0 0 0 1.5.9l10.5-6.500a1 1 0 0 0 0-1.800L9.5 4.600A1 1 0 0 0 8 5.500z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <div class="w">
+    <a class="logo" href="#top"><img src="images/icon.svg" alt="" width="42" height="42"><span>Keep<b>reel</b></span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#speed">Speed</a>
+      <a href="#how">How it works</a>
+      <a href="#sites">Sites</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="cta" href="#get"><svg aria-hidden="true"><use href="#down"/></svg>Get the app</a>
+    <button id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="w">
+    <div class="say">
+      <h1>Copy a link.<br>Keep the video.</h1>
+      <p class="lead">Paste a link from TikTok, YouTube, Instagram, Facebook or X, and it lands on your phone or PC in up to 1080p.</p>
+      <form id="form" novalidate>
+        <label for="url">Video link</label>
+        <div class="bar">
+          <input id="url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a video link">
+          <button type="button" id="paste">Paste</button>
+          <button id="go"><svg aria-hidden="true"><use href="#down"/></svg>Download</button>
+        </div>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <div class="get">
+        <a class="b" href="download/Keepreel-1.0.0.apk" download><svg aria-hidden="true"><use href="#android"/></svg><span>Android app<small>Android 10 or newer, 21 MB</small></span></a>
+        <a class="b" href="download/Keepreel-1.0.0.exe" download><svg aria-hidden="true"><use href="#windows"/></svg><span>Windows app<small>Windows 10 or 11, 34 MB</small></span></a>
+      </div>
+      <p class="free">Free. No account needed.</p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="pc"><div class="top"><i></i><i></i><i></i></div><img src="images/pc.webp" alt="" width="1680" height="1080"></div>
+      <div class="ph"><img src="images/phone.webp" alt="" width="780" height="1688"></div>
+      <span class="reel r1"><img src="images/surf.svg" alt=""><em>1080p</em></span>
+      <span class="reel r2"><img src="images/dance.svg" alt=""><em>MP3</em></span>
+      <span class="reel r3"><img src="images/ramen.svg" alt=""><em>720p</em></span>
+      <span class="reel r4"><img src="images/cat.svg" alt=""><em>1080p</em></span>
+    </div>
+  </div>
+</section>
+
+<section class="speed" id="speed">
+  <div class="w">
+    <div>
+      <h2>Eight lanes instead of one</h2>
+      <p>Video sites limit the speed of each connection. Keepreel opens up to eight at once, so the same file arrives several times faster.</p>
+    </div>
+    <div class="race" role="img" aria-label="The same 21 MB file: 8.0 seconds with one connection, 1.5 seconds with Keepreel">
+      <div class="lane"><p><b>1.5 s</b>Keepreel, eight connections</p><div class="eight"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="lane slow"><p><b>8.0 s</b>One connection</p><div class="one"><i></i></div></div>
+      <small>Our own test: a 21 MB file from a server that gives each connection 3 MB a second. Your internet and the site set the real speed.</small>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="w">
+    <h2>Three taps, start to finish</h2>
+    <ol>
+      <li><div class="pic copy"><div class="sheet"><img src="images/goal.svg" alt=""><span><s></s><s></s></span></div><b class="chip">Copy link</b></div><h3>Copy the link</h3><p>Open the video in its app, tap Share, then Copy link.</p></li>
+      <li><div class="pic round"><b><svg aria-hidden="true"><use href="#down"/></svg>Paste link</b></div><h3>Tap the round button</h3><p>Keepreel takes the link and finds the video. You can also share a video straight to the app.</p></li>
+      <li><div class="pic sizes"><b class="on">1080p<small>MP4</small></b><b>720p<small>MP4</small></b><b>480p<small>MP4</small></b><b>MP3<small>Audio</small></b></div><h3>Pick a quality</h3><p>Every size the video really has, or only the sound. It is saved in your Downloads folder.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sites" id="sites">
+  <div class="w"><h2>The places you already watch</h2><p>Public videos from these sites, and from many more that the apps know.</p></div>
+  <ul class="wall">
+    <li><img src="images/dance.svg" alt="" loading="lazy"><b>TikTok</b></li>
+    <li><img src="images/city.svg" alt="" loading="lazy"><b>YouTube</b></li>
+    <li><img src="images/surf.svg" alt="" loading="lazy"><b>Instagram</b></li>
+    <li><img src="images/cat.svg" alt="" loading="lazy"><b>Facebook</b></li>
+    <li><img src="images/goal.svg" alt="" loading="lazy"><b>X (Twitter)</b></li>
+    <li><img src="images/ramen.svg" alt="" loading="lazy"><b>Pinterest</b></li>
+  </ul>
+  <p class="w more">Also Snapchat, Reddit, Vimeo, Dailymotion, LinkedIn and Twitch.</p>
+</section>
+
+<section class="get-it" id="get">
+  <div class="w">
+    <h2>Get Keepreel</h2>
+    <p id="kept" hidden><span>Your link is saved here. After installing, open it in Keepreel.</span><button type="button" id="again">Open my video</button></p>
+    <div class="two">
+      <article id="for-android">
+        <svg aria-hidden="true"><use href="#android"/></svg>
+        <h3>For Android</h3>
+        <ol><li>Tap the button and open the file when it has arrived.</li><li>If your phone asks, allow your browser to install apps.</li><li>Tap Install, then open Keepreel.</li></ol>
+        <a class="big" href="download/Keepreel-1.0.0.apk" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Android</a>
+        <p>Version 1.0.0. The phone says "not found" or "not compatible"? Take the <a href="download/Keepreel-1.0.0-32bit.apk" download>version for older phones</a>.</p>
+      </article>
+      <article id="for-windows">
+        <svg aria-hidden="true"><use href="#windows"/></svg>
+        <h3>For Windows</h3>
+        <ol><li>Click the button and open the file.</li><li>If Windows shows a blue box, click More info, then Run anyway. It appears because the app is new and not signed.</li><li>Keepreel opens and puts an icon on your desktop.</li></ol>
+        <a class="big" href="download/Keepreel-1.0.0.exe" download><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+        <p>Version 1.0.0. No administrator password needed.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="w">
+    <h2>Questions</h2>
+    <div>
+      <details open><summary>Does pasting a link here download the video?</summary><p>Your link opens in the Keepreel app, and the app downloads the video straight from the site to your device. That is why you install it once. Nothing passes through a server of ours.</p></details>
+      <details><summary>Is it really free?</summary><p>Yes. Downloading is free, without an account.</p></details>
+      <details><summary>Can it download private videos?</summary><p>No. Only public videos that open without signing in.</p></details>
+      <details><summary>Where are my videos?</summary><p>In the Downloads folder of your phone or PC, inside a folder named Keepreel. The app also lists them.</p></details>
+      <details><summary>Is there an iPhone or Mac version?</summary><p>Not yet. Keepreel is for Android and Windows.</p></details>
+      <details><summary>What does Keepreel know about me?</summary><p>The apps send us nothing. They talk to the site that hosts your video, and to GitHub for updates of the downloading tool.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div class="last"><h2>Your next favourite video is worth keeping.</h2><a class="cta" href="#get"><svg aria-hidden="true"><use href="#down"/></svg>Get the app</a></div>
+    <div class="cols">
+      <div class="about"><a class="logo" href="#top"><img src="images/icon.svg" alt="" width="42" height="42"><span>Keep<b>reel</b></span></a><p>A fast video downloader for Android and Windows.</p></div>
+      <nav aria-label="Download"><h3>Download</h3><a href="#for-android">Android</a><a href="#for-windows">Windows</a><a href="https://github.com/MrAdnanAkbar/keepreel">GitHub</a></nav>
+      <nav aria-label="Keepreel"><h3>Keepreel</h3><a href="#speed">Speed</a><a href="#how">How it works</a><a href="#sites">Sites</a></nav>
+      <nav aria-label="Help"><h3>Help</h3><a href="#questions">Questions</a><a href="https://github.com/MrAdnanAkbar/keepreel/issues">Report a problem</a><a href="https://mradnanakbar.github.io/local-transfer/">Local Transfer</a></nav>
+    </div>
+    <p class="fine">Only download videos that are yours or that you have permission to save. Not affiliated with any of the sites named here.</p>
+  </div>
+  <div class="word" aria-hidden="true">Keepreel</div>
+</footer>
+
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <button type="button" class="x" id="close" aria-label="Close">&times;</button>
+  <h2 id="sheet-title"></h2>
+  <p id="sheet-text"></p>
+  <div id="video" hidden><img id="thumb" alt="" referrerpolicy="no-referrer"><div><b id="name" dir="auto"></b><small id="by" dir="auto"></small></div></div>
+  <div id="sizes" hidden></div>
+  <progress id="progress" max="100" hidden></progress>
+  <a class="big" id="app" download hidden><svg aria-hidden="true"><use href="#down"/></svg><span></span></a>
+  <button type="button" class="line" id="open" hidden>I have the app: open my video</button>
+</dialog>
+<script src="page.js" type="module"></script>
+</body>
+</html>
