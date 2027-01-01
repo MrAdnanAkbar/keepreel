@@ -183,3 +183,4 @@ progress::-webkit-progress-bar{background:none}progress::-webkit-progress-value{
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 12px}.nums b{padding:13px 0;text-align:center;border:1.5px solid rgba(255,255,255,.32);border-radius:14px;font-size:1.1rem}.nums .on{background:var(--mint);border-color:var(--mint);color:var(--dark)}
 .go{display:flex;gap:10px;align-items:center;justify-content:center;padding:16px;border-radius:16px;background:var(--mint);color:var(--dark);font-weight:800;font-size:1.1rem}.go svg{width:22px;height:22px}
 @media(max-width:860px){.whole{padding-block:20px 70px}.whole>.w{grid-template-columns:minmax(0,1fr);gap:34px}.acc .grid{grid-template-columns:repeat(3,1fr)}.acc .grid img{aspect-ratio:1}}
+.get small em{display:block;font-style:normal;font-weight:600;color:#5ee6c5}
