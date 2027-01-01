@@ -3,9 +3,26 @@
 <p><a href="https://mradnanakbar.github.io/keepreel/#for-android"><img src="images/readme-keepreel-android.webp" alt="Get Keepreel for Android 10 or newer" width="49%"></a>
 <a href="https://mradnanakbar.github.io/keepreel/#for-windows"><img src="images/readme-keepreel-windows.webp" alt="Get Keepreel for Windows 10 or 11" width="49%"></a></p>
 
-Paste a link from TikTok, YouTube, Instagram, Facebook or X, and the video is saved on your phone or PC. Downloading is free, without an account. Pro takes more videos at once.
+Keepreel saves public videos to your phone or PC. Copy the link of a video on TikTok, YouTube, Instagram, Facebook or X, paste it, and pick the quality you want. Downloading is free and needs no account.
 
-<img src="images/readme-keepreel-features.webp" alt="Eight connections for one file. Whole accounts and playlists. You choose the quality: 1080p, 720p, 480p or MP3. Updates itself with one click." width="100%">
+## What it does
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="images/readme-keepreel-speed.webp" alt="" width="100%"><br><br><b>Fast downloads</b><br>Video sites limit the speed of each connection. Keepreel opens up to eight at once, so the same file arrives sooner.</td>
+<td width="50%" valign="top"><img src="images/readme-keepreel-accounts.webp" alt="" width="100%"><br><br><b>Whole accounts and playlists</b><br>Paste the link of a YouTube or TikTok page. The videos are saved together in a folder with the account's name.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="images/readme-keepreel-quality.webp" alt="" width="100%"><br><br><b>The quality you choose</b><br>Take every size the video really has, in up to 1080p for free, or only the sound as MP3.</td>
+<td width="50%" valign="top"><img src="images/readme-keepreel-update.webp" alt="" width="100%"><br><br><b>Updates in one click</b><br>The app tells you when a new version is out, then downloads and installs it.</td>
+</tr>
+</table>
+
+## How it works
+
+1. Copy the link of a video in its app.
+2. Paste it in Keepreel, or share the video straight to the app.
+3. Pick a quality. The video is saved in your Downloads folder.
 
 ## Install
 
