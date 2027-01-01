@@ -184,3 +184,13 @@ progress::-webkit-progress-bar{background:none}progress::-webkit-progress-value{
 .go{display:flex;gap:10px;align-items:center;justify-content:center;padding:16px;border-radius:16px;background:var(--mint);color:var(--dark);font-weight:800;font-size:1.1rem}.go svg{width:22px;height:22px}
 @media(max-width:860px){.whole{padding-block:20px 70px}.whole>.w{grid-template-columns:minmax(0,1fr);gap:34px}.acc .grid{grid-template-columns:repeat(3,1fr)}.acc .grid img{aspect-ratio:1}}
 .get small em{display:block;font-style:normal;font-weight:600;color:#5ee6c5}
+/* Speed: bright bars on a calm, dark ground, so that they are easy to see. */
+.speed{color:var(--ink);background:radial-gradient(60% 90% at 78% 50%,rgba(94,230,197,.26),transparent 70%),linear-gradient(120deg,#0a3530,#0b2540)}
+.speed h2{color:#fff}.speed p{color:#d8efe9}
+.race{background:#062420;border:1.5px solid rgba(94,230,197,.55);box-shadow:0 30px 70px -24px #000c}
+.race .lane p{color:#fff;font-weight:600}
+.eight{gap:7px}.eight i{height:14px}.one i{height:30px;border-radius:15px}
+.eight i,.one i{background:rgba(255,255,255,.24)}
+.eight i::after{background:linear-gradient(90deg,#5ee6c5,#ffd057)}
+.slow b{color:#ff9f80}.one i::after{background:#ff8a66}
+.race small{color:#d8efe9;font-size:1rem}
